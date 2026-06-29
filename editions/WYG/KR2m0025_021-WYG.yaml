@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2m0025/WYG/v1/juan/21
+seq: 21
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2m0025_WYG_021-1a, image: WYG0648/WYG0648-0209c.png}
+body:
+  text: 大金集禮卷二十六原闕大金集禮卷二十六
+  hash: sha256:d2335ab1b971bb6552cc0dac32bdcda36892b0ecefcd6aacd65d468713628ce0
+metadata:
+  title: 大金集禮
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:51:28.674855'
+  juan_title: 卷二十六
+  source:
+    repository: kanripo
+    path: KR2m0025/KR2m0025_021.txt
+hash: sha256:3923a2c4761637bebb75fea366b6dc3af905c0846e63cbf6942e207f86b86615
